@@ -7,7 +7,7 @@ An end-to-end BI project analyzing 1.28 million US bank complaint records — bu
 ## Headline finding
 
 Barclays Bank Delaware resolves complaints on time in **99.93%** of cases, vs. **97.48%** across all other companies in the dataset. The real opportunity isn't response speed — it's reducing billing-dispute and fraud-related contact volume at the source. Full reasoning in the case study.
-
+## Dashboard Preview **Overview page** — market-wide volume, trend, and the Barclays-vs-market comparison: ![Dashboard Overview](images/Page-1.png) **Barclays Deep-Dive page** — filtered exclusively to Barclays, top issues and top states: ![Barclays Deep-Dive](images/page-2.png)
 ## Pipeline
 
 Raw CFPB data → profiled and cleaned in Python → modeled and queried in SQL → visualized in Power BI. Every number on the dashboard traces back to a SQL query that was validated before the chart was built.
